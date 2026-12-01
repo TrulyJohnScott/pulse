@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+sessions/
+*.mkv
+data/
+.workbench/
+
+# your own health/biometric data: stays on this computer
+share/
+ml/real_*.json
+lessons/*.ipynb
+
+# leftover build output from the old workbench folder (delete once nothing locks it)
+workbench/
+
+# notebooks: generated outputs and the bundled copy of app/src/pulseCore.ts
+notebooks/out/
+notebooks/tools/pulseCore.mjs

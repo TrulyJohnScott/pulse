@@ -1,0 +1,26 @@
+# Render blueprint: the public live page at pulse.shabilabs.fyi.
+# A static site: Render runs the build, then serves app/dist. There is no server code and
+# nothing is stored; the pulse is measured in each visitor's browser (see app/src/components/LiveWebcam.tsx).
+services:
+  - type: web
+    name: pulse-live
+    runtime: static
+    rootDir: app
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+    headers:
+      # the page may use this site's own camera access and nothing else
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(self), microphone=(), geolocation=()
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
+    domains:
+      - pulse.shabilabs.fyi

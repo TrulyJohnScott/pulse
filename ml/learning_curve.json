@@ -1,0 +1,264 @@
+{
+ "real": {
+  "fft": {
+   "within5": 0.062,
+   "n_test_windows": 16
+  },
+  "linear": {
+   "within5": 0.75,
+   "n_test_windows": 16,
+   "corr_cos_phi": 0.386
+  },
+  "gru": {
+   "within5": 0.75,
+   "n_test_windows": 16,
+   "corr_cos_phi": 0.491
+  }
+ },
+ "curve": {
+  "train_noise_minutes_available": 6.5,
+  "test_windows": 21,
+  "results": [
+   {
+    "pulse_pct": 0.2,
+    "minutes": 0,
+    "model": "fft",
+    "within5": 0.524,
+    "corr_cos_phi": null,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.2,
+    "minutes": 0.5,
+    "model": "linear",
+    "within5": 0.762,
+    "corr_cos_phi": 0.558,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.2,
+    "minutes": 0.5,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 17.8,
+    "within5": 0.81,
+    "corr_cos_phi": 0.627,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.2,
+    "minutes": 1,
+    "model": "linear",
+    "within5": 0.667,
+    "corr_cos_phi": 0.55,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.2,
+    "minutes": 1,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 19.6,
+    "within5": 0.81,
+    "corr_cos_phi": 0.662,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.2,
+    "minutes": 2,
+    "model": "linear",
+    "within5": 0.571,
+    "corr_cos_phi": 0.469,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.2,
+    "minutes": 2,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 19.6,
+    "within5": 0.857,
+    "corr_cos_phi": 0.556,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.2,
+    "minutes": 4,
+    "model": "linear",
+    "within5": 0.667,
+    "corr_cos_phi": 0.566,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.2,
+    "minutes": 4,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 18.9,
+    "within5": 0.857,
+    "corr_cos_phi": 0.759,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 0,
+    "model": "fft",
+    "within5": 0.905,
+    "corr_cos_phi": null,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 0.5,
+    "model": "linear",
+    "within5": 0.905,
+    "corr_cos_phi": 0.587,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 0.5,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 18.3,
+    "within5": 0.905,
+    "corr_cos_phi": 0.693,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 1,
+    "model": "linear",
+    "within5": 0.952,
+    "corr_cos_phi": 0.793,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 1,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 19.9,
+    "within5": 0.952,
+    "corr_cos_phi": 0.907,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 2,
+    "model": "linear",
+    "within5": 0.952,
+    "corr_cos_phi": 0.795,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 2,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 19.2,
+    "within5": 0.952,
+    "corr_cos_phi": 0.913,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 4,
+    "model": "linear",
+    "within5": 0.905,
+    "corr_cos_phi": 0.797,
+    "n": 21
+   },
+   {
+    "pulse_pct": 0.5,
+    "minutes": 4,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 19.9,
+    "within5": 0.905,
+    "corr_cos_phi": 0.92,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 0,
+    "model": "fft",
+    "within5": 1.0,
+    "corr_cos_phi": null,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 0.5,
+    "model": "linear",
+    "within5": 0.952,
+    "corr_cos_phi": 0.78,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 0.5,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 18.6,
+    "within5": 1.0,
+    "corr_cos_phi": 0.894,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 1,
+    "model": "linear",
+    "within5": 1.0,
+    "corr_cos_phi": 0.886,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 1,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 19.2,
+    "within5": 1.0,
+    "corr_cos_phi": 0.941,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 2,
+    "model": "linear",
+    "within5": 1.0,
+    "corr_cos_phi": 0.891,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 2,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 19.6,
+    "within5": 1.0,
+    "corr_cos_phi": 0.949,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 4,
+    "model": "linear",
+    "within5": 1.0,
+    "corr_cos_phi": 0.892,
+    "n": 21
+   },
+   {
+    "pulse_pct": 1.0,
+    "minutes": 4,
+    "model": "gru",
+    "params": 7026,
+    "train_s": 19.3,
+    "within5": 1.0,
+    "corr_cos_phi": 0.962,
+    "n": 21
+   }
+  ]
+ }
+}
